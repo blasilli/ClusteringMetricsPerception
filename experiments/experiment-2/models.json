@@ -8,6 +8,10 @@
     {
       "name": "Qwen3.8-27B",
       "model": "Qwen/Qwen3.8-27B"
+    },
+    {
+      "name": "gemma-4-31B-it",
+      "model": "google/gemma-4-31B-it"
     }
   ]
 }
